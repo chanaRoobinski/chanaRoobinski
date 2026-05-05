@@ -38,6 +38,7 @@ I'm a dedicated software engineer with experience in developing robust **Fronten
 ### 2. **Merhavit - Digital Library**
    - **Frontend:** [merhavit-front](https://github.com/diversi-tech/merhavit-front)
    - **Backend:** [merhavit-back](https://github.com/diversi-tech/merhavit-back)
+   - **Protfolio** [merhavit-protfolio](https://merhavit-portfolio.netlify.app)
    - **Tech Stack:** React • TypeScript • Node.js • Express
    - Smart digital library platform with file storage, management, and intelligent search capabilities.
 
